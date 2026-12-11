@@ -19,7 +19,7 @@ tracing = "0.1"
 
 # Runtime fetching/extraction, replacing the former shell installer.
 ureq = { version = "3", features = ["json"] }
-sevenz-rust2 = "0.22"
+sevenz-rust2 = "0.28"
 tar = "0.4"
 bzip2 = "0.6"
 
